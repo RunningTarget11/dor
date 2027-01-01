@@ -22,3 +22,10 @@ The app checks where `https://github.com/RunningTarget11/dor/releases/latest` re
 and from the "Check for updates" button, compares the `build-N` tag with its own build
 (versionCode − 1000), and offers to download `DOR-latest.apk`. This only works while the
 repo is public.
+
+## CHP 115 checklist
+The "115 Checklist" tab is generated from `checklist/` in RunningTarget11/dor-builder
+(`python3 checklist/build.py <page.html>...` updates it in every copy of the page; safe to re-run).
+**Never commit policy text.** HPM 70.6, 100.68 and others are marked "not for public disclosure"
+and these repos are public. The text lives in a private "DOR Policy File.json" the user loads in
+the app; it is stored only in that device's browser storage (IndexedDB `dor-policy`).

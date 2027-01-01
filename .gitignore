@@ -4,3 +4,6 @@ android/
 ios/
 dist/
 *.apk
+
+# Private policy text: never commit
+*[Pp]olicy*[Ff]ile*.json
